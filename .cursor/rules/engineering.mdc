@@ -1,0 +1,18 @@
+---
+description: Project engineering standards
+alwaysApply: true
+---
+
+- Follow PLAN.md as the source of truth.
+- Work on one implementation phase at a time.
+- Prefer simple, maintainable solutions.
+- Avoid unnecessary dependencies and abstractions.
+- Do not modify unrelated files.
+- Write tests for core functionality and edge cases.
+- Do not weaken tests to make them pass.
+- Run tests, linting and build after implementation.
+- After each implementation, explain what was implemented, what you changed and why.
+- Never log or expose sensitive email data or tokens.
+- Keep documentation minimal.
+- Report blockers and incomplete functionality.
+- Do not commit.
